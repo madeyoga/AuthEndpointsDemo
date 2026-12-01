@@ -4,3 +4,6 @@ allowBuilds:
   esbuild: false
   unrs-resolver: false
   vue-demi: false
+
+overrides:
+  'cross-spawn@>=7 <7.1.0': '^7.1.0'
